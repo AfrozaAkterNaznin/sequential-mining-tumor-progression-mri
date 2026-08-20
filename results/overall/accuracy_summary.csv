@@ -1,0 +1,4 @@
+Dataset,CV_Accuracy,Std_Dev,Remarks
+BraTS2021,0.996,0.005,Brain tumor - consistent symbolic progression
+LUMIERE,1,0,Longitudinal glioblastoma - perfectly modeled temporal change
+CirrMRI600plus,0.97,0.027,Liver cirrhosis - minor variation due to texture heterogeneity

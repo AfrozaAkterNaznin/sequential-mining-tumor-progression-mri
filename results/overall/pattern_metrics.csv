@@ -1,0 +1,6 @@
+Metric,BraTS2021,LUMIERE,CirrMRI600plus
+Total Patterns,200.0,200.0,200.0
+Average Pattern Length,4.19,4.34,4.19
+Max Count,298822.0,48180.0,58315.0
+Min Count,10822.0,403.0,1275.0
+Mean Count,43220.99,3611.68,5949.32

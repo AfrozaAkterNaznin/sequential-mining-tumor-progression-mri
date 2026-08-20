@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Virtual environments
+thesis_env/
+venv/
+env/
+.venv/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Raw medical datasets
+*.nii
+*.nii.gz
+*.dcm
+
+# Large archives and model files
+*.zip
+*.tar
+*.gz
+*.pt
+*.pth
+*.h5
+*.keras
+
+# Temporary files
+*.log
+*.tmp
+*.temp
