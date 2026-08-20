@@ -1,6 +1,6 @@
 ﻿# Sequential Mining Approach for Tumor Progression Analysis Using MRI Sequences
 
-A hybrid CNNâ€“Sequential Pattern Mining framework for MRI-based tumor progression analysis, symbolic representation, pattern discovery, prediction, and longitudinal visualization.
+A hybrid CNN-Sequential Pattern Mining framework for MRI-based tumor progression analysis, symbolic representation, pattern discovery, prediction, and longitudinal visualization.
 
 ## Overview
 
@@ -463,3 +463,4 @@ The MIT License applies to the original repository materials. Third-party datase
 This repository is an academic research project.
 
 The models, symbolic patterns, progression analyses, and reported experimental results are provided for research and educational purposes. They should not be interpreted as a clinically validated diagnostic or treatment system.
+
