@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite this work."
+title: "Sequential Mining Approach for Tumor Progression Analysis Using MRI Sequences"
+type: software
+authors:
+  - family-names: Naznin
+    given-names: "Afroza Akter"
+  - family-names: Jannat
+    given-names: "Sagufta"
+  - family-names: Akter
+    given-names: "Shahanaj"
+version: 1.0.0
+date-released: 2026-08-20
+license: MIT
+repository-code: "https://github.com/AfrozaAkterNaznin/sequential-mining-tumor-progression-mri"
